@@ -10,7 +10,7 @@
   "icons": [
     {
       "src": "icon.png",
-      "sizes": "512x512",
+      "sizes": "1439x1440",
       "type": "image/png",
       "purpose": "any maskable"
     }
