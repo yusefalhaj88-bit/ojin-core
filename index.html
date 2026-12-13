@@ -70,5 +70,14 @@
         });
     </script>
 
+    <!-- كود تسجيل Service Worker لضمان التعرف التام عليه عبر PWABuilder -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('./sw.js')
+                .then(() => console.log('Service Worker Registered Successfully'))
+                .catch((err) => console.log('Service Worker Failed', err));
+        }
+    </script>
+
 </body>
 </html>
